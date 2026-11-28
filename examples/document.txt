@@ -1,0 +1,1 @@
+The system indexes documents and retrieves relevant passages. The scheduler executes independent tasks concurrently. Checkpoints support recovery after interruption.

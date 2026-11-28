@@ -1,0 +1,18 @@
+{
+  "1": {
+    "median_seconds": 0.6385799800000029,
+    "python_peak_kib": 24.662109375,
+    "tasks": 41
+  },
+  "4": {
+    "median_seconds": 0.17432128100000455,
+    "python_peak_kib": 23.75,
+    "tasks": 41
+  },
+  "8": {
+    "median_seconds": 0.10000099799999873,
+    "python_peak_kib": 36.875,
+    "tasks": 41
+  },
+  "scope": "40 independent simulated I/O tasks (15 ms sleep) plus join, 3 trials; not LLM latency"
+}
